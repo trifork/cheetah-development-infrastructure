@@ -1,7 +1,7 @@
 ---
 services:
   kafka:
-    image: ${CHEETAH_DOCKER_REGISTRY-}cheetah-infrastructure-utils-kafka:strimzi-1.0.1-kafka-4.2.0-trifork-2.1.0
+    image: ${CHEETAH_DOCKER_REGISTRY-}cheetah-infrastructure-utils-kafka:strimzi-1.0.1-kafka-4.2.0-trifork-2.2.0
 
     container_name: kafka
     hostname: kafka
