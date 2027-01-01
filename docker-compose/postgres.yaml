@@ -2,7 +2,7 @@
 services:
   postgres-build-oidc-validator:
     container_name: postgres-build-oidc-validator
-    image: postgres:18.4
+    image: postgres:19.0
     restart: "no"
     environment:
       VALIDATOR_SO_PATH: /validator-out/pg_oidc_validator.so
@@ -19,7 +19,7 @@ services:
 
   postgres:
     container_name: postgres
-    image: postgres:18.4
+    image: postgres:19.0
     restart: unless-stopped
     mem_limit: 1024m
     ports:
